@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="hGz2Q1llg5JBZZGt8xnM">
+    <mxGraphModel dx="1030" dy="535" grid="1" gridSize="13" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="erCgIa6z6FW6broN3yk_-10" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Aluno" vertex="1">
+          <mxGeometry height="117" width="325" x="546" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-11" parent="erCgIa6z6FW6broN3yk_-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- disciplinas: Disciplina[*]" vertex="1">
+          <mxGeometry height="26" width="325" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-12" parent="erCgIa6z6FW6broN3yk_-10" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="325" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-13" parent="erCgIa6z6FW6broN3yk_-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ adicionarDisciplina(disciplina: Disciplina): void&lt;/div&gt;&lt;div&gt;+ exibirResultados(): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="325" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-14" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Disciplina(abstract)" vertex="1">
+          <mxGeometry height="91" width="325" x="208" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-16" parent="erCgIa6z6FW6broN3yk_-14" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="325" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-17" parent="erCgIa6z6FW6broN3yk_-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getResultado(): boolean (abstract)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="325" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-18" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="DisciplinaEspecialização" vertex="1">
+          <mxGeometry height="117" width="325" x="13" y="351" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-19" parent="erCgIa6z6FW6broN3yk_-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- conceito: char" vertex="1">
+          <mxGeometry height="26" width="325" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-20" parent="erCgIa6z6FW6broN3yk_-18" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="325" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-21" parent="erCgIa6z6FW6broN3yk_-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getResultado(): boolean" vertex="1">
+          <mxGeometry height="57" width="325" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-22" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="DisciplinaGraduação" vertex="1">
+          <mxGeometry height="117" width="325" x="481" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-23" parent="erCgIa6z6FW6broN3yk_-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- notas: double[*]" vertex="1">
+          <mxGeometry height="26" width="325" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-24" parent="erCgIa6z6FW6broN3yk_-22" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="325" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-25" parent="erCgIa6z6FW6broN3yk_-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getResultado(): boolean&lt;/div&gt;- calculaMedia(): double" vertex="1">
+          <mxGeometry height="57" width="325" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-26" edge="1" parent="1" source="erCgIa6z6FW6broN3yk_-14" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;entryX=-0.015;entryY=-0.06;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="erCgIa6z6FW6broN3yk_-13" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="370.5" y="108.58" />
+            </Array>
+            <mxPoint x="351" y="110" as="sourcePoint" />
+            <mxPoint x="511" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-27" edge="1" parent="1" source="erCgIa6z6FW6broN3yk_-18" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="erCgIa6z6FW6broN3yk_-17" value="Extends">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="175.5" y="270.5" />
+            </Array>
+            <mxPoint x="26" y="260" as="sourcePoint" />
+            <mxPoint x="186" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="erCgIa6z6FW6broN3yk_-28" edge="1" parent="1" source="erCgIa6z6FW6broN3yk_-22" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="erCgIa6z6FW6broN3yk_-17" value="Extends">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="643.5" y="273" />
+            </Array>
+            <mxPoint x="624.5" y="340.5" as="sourcePoint" />
+            <mxPoint x="656.5" y="260.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
